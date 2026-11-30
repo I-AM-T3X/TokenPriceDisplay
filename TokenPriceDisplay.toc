@@ -2,7 +2,7 @@
 ## Title: Token Price Display
 ## Notes: Displays the current WoW Token price in a small movable window.
 ## Author: I-AM-T3X
-## Version: 1.6.7
+## Version: 1.6.8
 ## SavedVariables: TokenPriceDisplayDB, TokenPriceDisplaySettings, TokenPriceHistoryDB
 
 TokenPriceDisplay.lua
